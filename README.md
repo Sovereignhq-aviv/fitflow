@@ -4,7 +4,35 @@ An Android app, and the same thing as a web page. A food and training log with
 no account and no server: your data stays in the app's own storage and is never
 uploaded anywhere.
 
-## What it does
+## What it does (v1.2)
+
+v1.2 is tailored to one person, in Hebrew and right to left.
+
+**אימון (Train)** — a fixed two-workout plan. A: dumbbell chest press, standing
+shoulder press, horizontal leg press, cable triceps pushdown, decline crunches.
+B: assisted pull-ups on the gravitron (less assist is progress), seated biceps
+curls, Roman chair back extensions. The app offers A or B, whichever did not come
+last. The live screen shows only the next set: exercise, weight, reps, a big
+**בוצע** (done) button and +/− for reps and weight. Rule: 3 sets; once every set
+reaches 12 reps at one weight, the next workout offers the next weight (step per
+exercise, editable) at 8–10 reps. Grip exercises (chest, shoulders, triceps,
+gravitron, curls) ask for hand pain 0–10 after every set and offer to stop the
+exercise above 3; the morning after a workout the app asks again. After the
+workout: volume per exercise (weight × reps over all sets, per hand for
+dumbbells, body weight minus assist for the gravitron, reps for bodyweight work)
+with the % change from last time, and an optional short run (distance, time,
+pace worked out).
+
+**צום (Fast)** — a 16:8 timer started by "last bite", the usual eating window
+(12:00–20:00, editable) and a one-day move of it. Weigh-ins live here too.
+Calorie and macro tracking (everything described below) is hidden by default and
+switched on under **הגדרות (Settings)**; data logged before stays.
+
+**התקדמות (Progress)** — volume per exercise with the pre-break best as the
+target, this week (workouts, 16 h fasts, runs), hand pain per workout, runs,
+weight goal and trend, and the workout history.
+
+The v1.1 food features, when switched on:
 
 **Today** — search a built-in list of ~74 common foods (or add your own), pick a
 portion in grams, and it logs the calories and macros. A dial shows calories left
@@ -24,18 +52,6 @@ Two faster ways in:
   food list, so the second scan of the same thing works offline. This one needs
   the server: the claude.ai page is walled off from other sites.
 
-**Gym** — log a session as exercises with sets of weight × reps. Each exercise shows
-what you lifted last time so you know what to beat, plus session volume, estimated
-one-rep max, and a PR flag when you beat your best.
-
-**Progress** — long-term goal (target weight, % of the way there, projected finish
-date from your actual 4-week trend), this week (gym sessions and days on target),
-a weight chart, 14 days of calories against target, and your best lift per exercise.
-
-**You** — age, height, weight, sex and activity level. From those it works out what
-you burn (Mifflin-St Jeor × activity factor), applies your goal and pace, and sets
-daily calorie and macro targets. Every number can be overridden by hand.
-
 ## Installing it on a phone
 
 Open this on the phone and the download starts — no account, no sign-in:
@@ -45,7 +61,7 @@ Open this on the phone and the download starts — no account, no sign-in:
 That link always points at the newest release. Android will ask once for
 permission to install from your browser.
 
-Only releases from **v1.1** onwards share a signing key, so a later version
+Only releases from **v1.1** onwards share a signing key (v1.2 included), so a later version
 installs straight over an earlier one. v1.0 was signed with a throwaway key and
 would have to be uninstalled first.
 
